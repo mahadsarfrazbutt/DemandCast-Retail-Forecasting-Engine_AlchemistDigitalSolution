@@ -1,0 +1,4 @@
+online_retail_II.xlsx filter=lfs diff=lfs merge=lfs -text
+data/processed/online_retail_II_clean.xlsx filter=lfs diff=lfs merge=lfs -text
+data/raw/online_retail_II.xlsx filter=lfs diff=lfs merge=lfs -text
+data/processed/synthetic_retail.csv filter=lfs diff=lfs merge=lfs -text
