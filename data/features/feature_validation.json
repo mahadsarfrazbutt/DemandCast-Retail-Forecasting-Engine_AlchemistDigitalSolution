@@ -1,0 +1,12 @@
+{
+  "feature_rows": 46103999,
+  "active_series": 85038,
+  "series_with_one_sales_day": 16529,
+  "source_rows": 1190751,
+  "sales_units": 12948654,
+  "excluded_lines": 25119,
+  "last_date": "2011-12-09",
+  "validation": "passed",
+  "validated_rows": 46103999,
+  "validated_series": 85038
+}
