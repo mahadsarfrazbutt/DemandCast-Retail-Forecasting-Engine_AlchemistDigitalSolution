@@ -1,0 +1,4 @@
+Fold,Origin,ValidationStart,ValidationEnd,TrainingRows,InnerValidationRows,DiskTrainingOrigins,DiskFirstOrigin,DiskLastOrigin,EligibleSeries,ShortHistory,NotActiveAtOrigin,RawCrossedRows,RawNegativeValues,MaxRawCrossing,UnseenProductRows,SeriesPercent,TrainingOrigins,FirstTrainingOrigin,LastTrainingOrigin,SeasonalCalibrationWindows,EvaluationPercent
+1,2011-09-10,2011-09-11,2011-10-10,8416710,2374590,4,2010-10-09,2011-06-18,80272,344,4422,0,0,0.0,180,100,4,2010-10-09,2011-06-18,233297,100
+2,2011-10-10,2011-10-11,2011-11-09,8416710,2408160,4,2010-10-09,2011-06-18,82108,318,2612,44,44,0.0017063658175953881,630,100,4,2010-10-09,2011-06-18,237328,100
+3,2011-11-09,2011-11-10,2011-12-09,10824870,2463240,5,2010-10-09,2011-09-10,83694,241,1103,198,198,0.01076423712713254,990,100,5,2010-10-09,2011-09-10,241533,100
