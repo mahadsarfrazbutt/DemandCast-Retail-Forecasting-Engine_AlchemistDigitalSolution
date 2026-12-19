@@ -1,0 +1,11 @@
+{
+  "TrainingCutoff": "2011-09-10",
+  "ValidationEnd": "2011-10-10",
+  "FirstDate": "2009-12-01",
+  "Seed": 42,
+  "SyntheticRows": 131764,
+  "MappedProducts": 5084,
+  "UnknownProductCategory": "Other",
+  "FitSource": "original_master_rows_through_cutoff",
+  "SyntheticIDs": "unique within this fold"
+}
