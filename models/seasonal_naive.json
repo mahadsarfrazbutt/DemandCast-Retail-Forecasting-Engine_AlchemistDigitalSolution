@@ -1,0 +1,322 @@
+{
+  "Cutoff": "2011-12-09",
+  "Origins": [
+    "2011-09-10",
+    "2011-10-10",
+    "2011-11-09"
+  ],
+  "Method": "pooled_signed_errors_by_lead_and_record_origin",
+  "Windows": 246074,
+  "Groups": {
+    "original": {
+      "Windows": 146072,
+      "Offsets": [
+        {
+          "LeadDay": 1,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 2,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 3,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 4,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 5,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 6,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 7,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 8,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 9,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 10,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 11,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 12,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 13,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 14,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 15,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 16,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 17,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 18,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 19,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 20,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 21,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 22,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 23,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 24,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 25,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 26,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 27,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 28,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 29,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 30,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        }
+      ]
+    },
+    "synthetic": {
+      "Windows": 100002,
+      "Offsets": [
+        {
+          "LeadDay": 1,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 2,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 3,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 4,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 5,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 6,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 7,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 8,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 9,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 10,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 11,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 12,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 13,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 14,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 15,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 16,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 17,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 18,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 19,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 20,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 21,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 22,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 23,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 24,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 25,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 26,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 27,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 28,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 29,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        },
+        {
+          "LeadDay": 30,
+          "P10Error": 0.0,
+          "P90Error": 0.0
+        }
+      ]
+    }
+  }
+}
