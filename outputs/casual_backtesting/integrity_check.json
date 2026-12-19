@@ -1,0 +1,20 @@
+{
+  "ProtectedFilesUnchanged": true,
+  "FoldChecks": [
+    {
+      "Cutoff": "2011-09-10",
+      "ValidationEnd": "2011-10-10",
+      "Regeneration": "identical"
+    },
+    {
+      "Cutoff": "2011-10-10",
+      "ValidationEnd": "2011-11-09",
+      "Regeneration": "identical"
+    },
+    {
+      "Cutoff": "2011-11-09",
+      "ValidationEnd": "2011-12-09",
+      "Regeneration": "identical"
+    }
+  ]
+}
