@@ -1,0 +1,72 @@
+{
+  "Configuration": {
+    "Development": {
+      "origin_spacing": 84,
+      "origin_count": 2,
+      "series_percent": 100,
+      "max_rounds": 12
+    },
+    "Full": {
+      "origin_spacing": 84,
+      "origin_count": 5,
+      "series_percent": 100,
+      "max_rounds": 200
+    }
+  },
+  "Stages": {
+    "development_subset": {
+      "WallSeconds": 354.58,
+      "CPUSeconds": 119.78,
+      "AverageCPUPercent": 33.8,
+      "PeakRSSMB": 174.6,
+      "MinAvailableMB": 375.9
+    },
+    "development_run_1": {
+      "WallSeconds": 139.26,
+      "CPUSeconds": 44.67,
+      "AverageCPUPercent": 32.1,
+      "PeakRSSMB": 188.5,
+      "MinAvailableMB": 625.3
+    },
+    "development_run_2": {
+      "WallSeconds": 97.26,
+      "CPUSeconds": 40.52,
+      "AverageCPUPercent": 41.7,
+      "PeakRSSMB": 186.4,
+      "MinAvailableMB": 765.0
+    },
+    "source_hash_recheck": {
+      "WallSeconds": 107.03,
+      "CPUSeconds": 20.67,
+      "AverageCPUPercent": 19.3,
+      "PeakRSSMB": 157.8,
+      "MinAvailableMB": 855.8
+    }
+  },
+  "DevelopmentFeatureRows": 218980,
+  "DevelopmentReproducible": true,
+  "DevelopmentHashes": {
+    "backtesting\\folds.csv": "d4ef2d65716cb02b4c653aae0cc03a2d8d829a7f0eed780a794a3ff6a675c2f6",
+    "backtesting\\metrics_by_group.csv": "abc369ac5cb62fadf279bcf97fc8c65f0f6f861cfeb490cd9e21d59540a5f517",
+    "backtesting\\model_comparison.csv": "6eb2f75ec17eecd18d83272a533ac75f3198913c4ed5808a609c74202f9f30ab",
+    "forecasts\\forecast_14_day.csv": "ed153948c48e548021725952d320aaa6aa0cc0dd29378ad843c830ab0b2dc6de",
+    "forecasts\\forecast_30_day.csv": "c60b091829beafa3d31e13ab42ee33b2e9dc0de39422a6fece4a6447ca0a0745",
+    "forecasts\\forecast_summary.json": "aef1144b05e49aabf98d3c4325e4bc773485db6dc1294b6161c5905f139227c1",
+    "models\\lightgbm_metadata.json": "7337be67f9d517fd0b93f70923e95380c43647724dc13331372052dc42b1f0a8",
+    "models\\lightgbm_p10.txt": "a2941c5812d7b4840ee72ae095e09f00dedcb0544ebadf0a1f44c2df46dded92",
+    "models\\lightgbm_p50.txt": "2b4fc754966fc0f1f6c62b5c6db32f0737bb07c1bc0aca0de85cb1491e89476d",
+    "models\\lightgbm_p90.txt": "7387bc785c66c85db53f3fc37873ffda9105c9e7720612b03302b9222f7464a2",
+    "models\\seasonal_naive.json": "dc16e00c4c06dac3ce3cd161a464ea303a8c35d2a235260a93600b9c1206a025"
+  },
+  "SourcesUnchanged": true,
+  "SourceHashes": {
+    "online_retail_II.xlsx": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "data\\raw\\online_retail_II.xlsx": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "data\\processed\\online_retail_II_clean.xlsx": "a8f69fc2ae60688d17b41f89ee7bc071ae00c2890231dc289797f0e471f2d9d1",
+    "data\\processed\\synthetic_retail.csv": "2e08de489021ce72c9437facc7acff9c61e897c5b21ec6147bb42141ee1001e2",
+    "data\\processed\\synthetic_store_demand.csv": "8fdbfd84fbf0563c98848737aa41608027ab189b834fa5f1d88cb073370a4495",
+    "data\\processed\\product_category_map.csv": "be56ff5ab69a92005ce2385846f24fa2e346c317b987968f2d53695dc87078be",
+    "data\\features\\forecasting_features.csv": "c381024101b98da41262d9f1d37639c3b91c39cfd978211222f4412d5b0ee9ed"
+  },
+  "FeatureBytes": 4073839911
+}
