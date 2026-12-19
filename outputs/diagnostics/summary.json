@@ -1,0 +1,21 @@
+{
+  "Fold": 1,
+  "Origin": "2011-09-10",
+  "DiagnosticSeriesPercent": 2,
+  "Training": {
+    "TrainingRows": 8416710,
+    "ValidationRows": 2374590,
+    "TrainingOrigins": 4,
+    "FirstTrainingOrigin": "2010-10-09",
+    "LastTrainingOrigin": "2011-06-18",
+    "ValidationOrigin": "2011-08-11",
+    "BestIterations": [
+      1,
+      1,
+      106
+    ]
+  },
+  "ResidualCalibration": "sampled historical windows by lead and record origin",
+  "Model": "reproduced full-data fold with existing settings",
+  "Note": "Diagnostics use the existing retrospective synthetic data."
+}
